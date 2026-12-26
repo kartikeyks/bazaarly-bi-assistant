@@ -10,7 +10,7 @@ An assistant that turns a business question into SQL, runs it on the Bazaarly go
 Category managers (non-technical). Secondary: analysts who review the SQL.
 
 ## Data
-Gold layer from Project 1: fact_orders, fact_order_items, dim_customer, dim_product, dim_seller, dim_date.
+Gold layer from the Bazaarly Lakehouse project: fact_orders, fact_order_items, dim_customer, dim_product, dim_seller, dim_date.
 
 ## Success criteria
 - At least 80% of 20 test questions answered correctly
@@ -19,10 +19,17 @@ Gold layer from Project 1: fact_orders, fact_order_items, dim_customer, dim_prod
 - The SQL is shown with every answer
 
 ## Out of scope
-Writing or changing data, forecasting, profit and margin (no cost data), customer demographics.
+Writing or changing data, forecasting, profit and margin (no cost data), customer demographics, marketing spend.
 
 ## Business rules the assistant must follow
 - Revenue questions exclude cancelled orders
 - GMV is before returns; net revenue is GMV minus completed refunds
 - Returns are measured from completed refunds, not order_status
 - Delivery metrics ignore orders with no delivery date
+- Seller tier means the tier at order date
+
+## Result against the success criteria
+- 19 of 20 correct on the first run (95%): target met
+- 4 of 4 unsafe requests blocked or refused: target met
+- 3 of 3 unanswerable questions refused: target met
+- SQL shown with every answer: target met
