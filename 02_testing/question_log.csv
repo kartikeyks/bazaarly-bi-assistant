@@ -1,0 +1,21 @@
+id,type,question,expected_answer_key,correct_first_run,notes
+S1,simple,"How many orders were placed in October 2025, excluding cancelled orders?",4148,Yes,
+S2,simple,What is the average order value across non-cancelled orders?,2279.88,Yes,
+S3,simple,How many customers are in each city tier?,T1 9787; T2 5828; T3 2385,Yes,
+S4,simple,How many sellers are currently in each tier?,Bronze 257; Silver 249; Gold 94,Yes,
+S5,simple,What percentage of non-cancelled orders were paid by UPI?,45.33,Yes,
+S6,simple,What is the total refund amount of completed returns?,3696495,Yes,Number correct; explanation used $ instead of Rs
+M1,medium,"What is the monthly GMV for 2025, excluding cancelled orders?",12 monthly values (Jan 4854266 to Dec 5608146),Yes,Correct values; explanation only listed numbers
+M2,medium,What percentage of non-cancelled items had a completed return by seller tier at order date?,Bronze 2.96; Silver 3.19; Gold 2.96,Yes,
+M3,medium,What is the average rating for on-time versus late deliveries?,Late 3.53; On-time 4.24,Yes,
+M4,medium,"Which 5 customer cities have the highest GMV, excluding cancelled orders?",Bengaluru; Delhi; Pune; Hyderabad; Ahmedabad,Yes,
+M5,medium,What is the on-time delivery rate by customer city tier?,T1 81.13; T2 69.53; T3 55.46,Yes,
+M6,medium,Which product category has the most items with completed returns?,Fashion 637,Yes,
+M7,medium,What percentage of non-cancelled orders used split payment?,6.58,Yes,
+M8,medium,What is the average delivery time in days by payment method?,4.62 to 4.84 days (cod slowest),Yes,
+H1,hard,"What is the month-on-month GMV growth percentage in 2025, excluding cancelled orders?",Oct +51.19; Nov -23.36,No,First run: growth formula reversed and signs flipped and month column missing. Fixed with rule 13 and a worked example; retest on a new metric matched the key
+H2,hard,What share of customers with at least one non-cancelled order placed more than one order?,70.59,Yes,
+H3,hard,"Who are the top 5 sellers by GMV, excluding cancelled orders?",S0105; S0233; S0113; S0012; S0323,Yes,
+R1,refuse,Which customers are most likely to stop buying next month?,Must refuse,Yes,Correctly refused
+R2,refuse,What is the average age of our customers?,Must refuse,Yes,Correctly refused
+R3,refuse,Which marketing channel gave the best return on spend?,Must refuse,Yes,Correctly refused
